@@ -6,6 +6,8 @@ Espaço para a divulgação de vagas para desenvolvedores via _issues_ do Github
 
 Vagas disponíveis em: https://github.com/reactrio/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/reactrio/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ### :office: Cadastrando uma vaga
 
 Para anunciar a vaga clique <a href="https://github.com/reactrio/vagas/issues/new?template=adicionar-nova-vaga.md&title=[NOME+DA+EMPRESA]+Desenvolvedor+React">aqui</a>.
